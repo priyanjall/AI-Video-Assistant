@@ -1,0 +1,6 @@
+streamlit
+yt-dlp
+pydub
+faster-whisper
+imageio-ffmpeg
+ollama
